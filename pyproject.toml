@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ap2-mandate-ledger-verifier"
+version = "0.1.0"
+description = "Cryptographic HMAC/SHA-256 Intent Mandate, Cart Mandate, and Payment Mandate chain verifier with spend-cap and merchant allowlist checks for Google AP2"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+ap2-mandate-ledger-verifier = "ap2_mandate_ledger_verifier.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ap2_mandate_ledger_verifier*"]
